@@ -1,11 +1,11 @@
 {
-  "name": "Al-Quran (Tajweed) & Hadith — বাংলা",
-  "short_name": "কুরআন ও হাদীস",
-  "description": "Color-coded Tajweed Quran with Maulana Muhiuddin Khan Bengali translation and Hadith Sharif.",
+  "name": "NOOR — Quran, Hadith & Salah",
+  "short_name": "NOOR",
+  "description": "Color-coded Tajweed Quran with Maulana Muhiuddin Khan Bengali translation, Prayer Timer, Hadith, Tasbih & Qibla.",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#fbf8f1",
-  "theme_color": "#0f6b4e",
+  "background_color": "#f6f2e9",
+  "theme_color": "#0e382c",
   "icons": [
     {
       "src": "./icon.svg",
